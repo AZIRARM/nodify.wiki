@@ -100,8 +100,6 @@ If you have multilingual content, consider using language prefixes in your slugs
 
 With Nodify Headless CMS, you don’t need to be a developer to configure clean URLs. Just assign a slug via the admin panel — and you’re done. Whether it's a blog post, an image, or a script file, every piece of content can have a friendly, memorable address.
 
-
-## Tags
 #nodify  
 #headlesscms  
 #nodifycms  
