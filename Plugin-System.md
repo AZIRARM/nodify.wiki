@@ -54,6 +54,38 @@ $with(bootstrap5.0.2)
 
 In the above example, the plugins `jquery3.7.1` and `bootstrap5.0.2` are applied to the content. These plugins will be loaded and executed automatically when the content is rendered, ensuring that the necessary JavaScript and CSS resources are included.
 
+
+### Using Plugins in Your Content
+Once a plugin is included in your content using $with(pluginName), it is important to wait for the plugin's resources to be fully loaded before calling any functions that depend on them. This is especially true for libraries like jQuery.
+
+Here is an example of how to safely use jQuery in your custom script after including the plugin:
+
+```javascript
+window.addEventListener('load', function () {
+  console.log('✅ La page entière est chargée (HTML, CSS, images, scripts)');
+  
+  if (window.jQuery) {
+    mySuperFunction();  // Replace with your actual function that uses jQuery
+  } else {
+    console.warn('❌ jQuery non disponible');
+  }
+});
+```
+
+
+This approach ensures that:
+
+1. The page is fully loaded (including the plugin scripts).
+
+2. jQuery is available in the global scope (window.jQuery).
+
+3. Your function is only executed if jQuery has been successfully loaded.
+
+This pattern helps avoid runtime errors caused by trying to use a plugin library before it is ready.
+
+
+
+
 ### Creating a Plugin
 
 To create a new plugin, follow these steps:
