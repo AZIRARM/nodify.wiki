@@ -49,5 +49,16 @@ This document will guide you through the main features of Nodify.
 ## Support
 For any questions or problems, please contact our support at the following address: \[Replace with the support email address]
 
+## Developer Notes
+* When adding content via the API, it is recommended to append the request parameter `status=SNAPSHOT` to the URLs for nodes and contents.  
+  Upon publication, nodes and contents will automatically switch to `status=PUBLISHED`, while their versions will always remain in `SNAPSHOT`.  
+* Analytics only apply to nodes and contents that are in the `PUBLISHED` state.  
+* To access a node or content from the API, both the node/content itself **and all its parent nodes** must be published. Otherwise, the API will return a `404` error.  
+
 ## Conclusion
 This document has provided you with an overview of Nodify's features. For more in-depth usage, we invite you to explore the various options offered by the platform.
+
+---
+
+## Tags
+#Nodify #HeadlessCMS #ContentManagement #SNAPSHOT #PUBLISHED #API #Analytics #DeveloperGuide #CMS #Documentation
