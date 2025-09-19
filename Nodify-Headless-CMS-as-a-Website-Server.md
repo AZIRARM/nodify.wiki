@@ -56,7 +56,7 @@ export async function getStaticProps() {
 
   return { props: { posts } };
 }
-
+```
 Conclusion
 
 Nodify Headless CMS is a powerful and scalable solution for running a blog or personal website. Its multilingual capabilities and API-driven approach make it an ideal choice for content creators who need flexibility and seamless translation management.
