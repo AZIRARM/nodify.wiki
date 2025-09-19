@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Handling translations efficiently is crucial for multilingual websites. In this templating system, translations are accessible using the `$trans(KEY_TRANSLATION)` syntax, allowing content to be dynamically translated based on the available language settings.
+Handling translations efficiently is crucial for multilingual websites. In this templating system, translations are accessible using the `$translate(KEY_TRANSLATION)` syntax, allowing content to be dynamically translated based on the available language settings.
 
 ## Creating Translations
 
@@ -25,8 +25,8 @@ If multiple translations share the same key, the one defined in the content take
 
 ### Example Usage:
 ```html
-<h1>$trans(WELCOME_MESSAGE)</h1>
-<p>$trans(DESCRIPTION)</p>
+<h1>$translate(WELCOME_MESSAGE)</h1>
+<p>$translate(DESCRIPTION)</p>
 ```
 
 ## Managing Languages
