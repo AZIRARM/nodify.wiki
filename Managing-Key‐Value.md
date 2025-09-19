@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Key-value pairs allow dynamic data insertion within content. In this templating system, values are accessible using the `$val(KEY) ` syntax, making it easy to reuse predefined data across different templates and nodes.
+Key-value pairs allow dynamic data insertion within content. In this templating system, values are accessible using the `$value(KEY) ` syntax, making it easy to reuse predefined data across different templates and nodes.
 
 ## Creating Key-Value Pairs
 
@@ -24,8 +24,8 @@ If multiple values share the same key, the one defined in the content takes prio
 
 ### Example Usage:
 ```html
-<p>Welcome, $val(USERNAME)!</p>
-<p>Your current plan: $val(USER_PLAN)</p>
+<p>Welcome, $value(USERNAME)!</p>
+<p>Your current plan: $value(USER_PLAN)</p>
 ```
 
 ## Managing Values
